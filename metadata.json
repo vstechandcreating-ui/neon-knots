@@ -1,0 +1,6 @@
+{
+  "name": "Neon Knots",
+  "description": "An elegant arcade puzzle game to untangle neon ropes on a 10x10 grid with glowing tactile mechanics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
